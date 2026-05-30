@@ -1,0 +1,6 @@
+{
+  "name": "CipherLang / Pyra",
+  "description": "An interactive playground, visual compiler, and security sandbox for CipherLang/Pyra: a security-native, Zero Trust programming language designed for defense-in-depth mission-critical systems.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
